@@ -3,6 +3,9 @@
 A responsive, modern developer portfolio showcasing my technical skills, academic background, projects, and contact information. Built using HTML, CSS, and JavaScript with a professional dark navy design and an optional light theme.
 
 **Live Demo:** https://shahid-portfolio-rose.vercel.app/
+| Dark theme | Light theme |
+|---|---|
+| ![Dark theme](screenshots/portfolio-dark.png) | ![Light theme](screenshots/portfolio-light.png) |
 
 ## Features
 
